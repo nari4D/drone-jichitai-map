@@ -1774,5 +1774,21 @@
   "url": "https://www.city.funabashi.lg.jp/machi/kouen/002/p152071.html",
   "result": "prohibited",
   "quote": "公園等での小型無人飛行機（ドローン等）の使用は禁止しております。"
+ },
+ {
+  "date": "2026-11-29",
+  "muni": "鴨川市",
+  "pref": "千葉県",
+  "url": "https://www.city.kamogawa.lg.jp/index.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-11-29",
+  "muni": "熊谷市",
+  "pref": "埼玉県",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/midokoro/1004751/1004764/index.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
  }
 ]
