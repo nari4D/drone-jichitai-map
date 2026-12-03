@@ -1790,5 +1790,13 @@
   "url": "https://www.city.kumagaya.lg.jp/kanko/midokoro/1004751/1004764/index.html",
   "result": "unknown",
   "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-04",
+  "muni": "一宮町",
+  "pref": "千葉県",
+  "url": "https://www.town.ichinomiya.chiba.jp/kosodate/education/gakkolink/torami-e/2.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
  }
 ]
