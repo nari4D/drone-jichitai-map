@@ -1798,5 +1798,13 @@
   "url": "https://www.town.ichinomiya.chiba.jp/kosodate/education/gakkolink/torami-e/2.html",
   "result": "unknown",
   "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-05",
+  "muni": "南足柄市",
+  "pref": "神奈川県",
+  "url": "https://www.city.minamiashigara.kanagawa.jp/kurashi/zeikin/furusato/p05525.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
  }
 ]
