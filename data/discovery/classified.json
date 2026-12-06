@@ -1806,5 +1806,13 @@
   "url": "https://www.city.minamiashigara.kanagawa.jp/kurashi/zeikin/furusato/p05525.html",
   "result": "unknown",
   "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-06",
+  "muni": "日の出町",
+  "pref": "東京都",
+  "url": "https://www.town.hinode.tokyo.jp/0000004926.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
  }
 ]
