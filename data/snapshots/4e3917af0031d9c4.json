@@ -2,8 +2,8 @@
  "url": "https://www.city.taito.lg.jp/kenchiku/hanamidori/koen/riyo.html",
  "owner": "台東区",
  "pref": "東京都",
- "etag": "W/\"65d1-661731fc4332e\"",
- "last_modified": "Mon, 30 Nov 2026 00:02:22 GMT",
+ "etag": "W/\"65f7-661fff153ccf5\"",
+ "last_modified": "Mon, 07 Dec 2026 00:02:33 GMT",
  "digest": "37597ed6bbd1f3e51b808b782f2f72092aa0671e3bc444638bef19cdac77e5ec",
  "keywords": [
   "ドローン",
@@ -16,5 +16,5 @@
   "制御不能による衝突防止やプライバシー保護の観点等から、ラジコン・ドローン等の使用を禁止しています。",
   "（手元を離れて制御ができなくなる恐れがある類似の機器を含む）"
  ],
- "checked": "2026-11-30"
+ "checked": "2026-12-07"
 }
