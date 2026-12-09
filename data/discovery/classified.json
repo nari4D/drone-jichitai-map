@@ -1814,5 +1814,21 @@
   "url": "https://www.town.hinode.tokyo.jp/0000004926.html",
   "result": "unknown",
   "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-09",
+  "muni": "鴨川市",
+  "pref": "千葉県",
+  "url": "https://www.city.kamogawa.lg.jp/index.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-09",
+  "muni": "熊谷市",
+  "pref": "埼玉県",
+  "url": "https://www.city.kumagaya.lg.jp/kanko/midokoro/1004751/1004764/1004766.html",
+  "result": "prohibited",
+  "quote": "公園利用者の安全を確保する観点から、都市公園等における無人航空機（ドローン）等の使用は、熊谷市都市公園条例第5条（9）に規定する「都市公園の管理に支障を及ぼす行為をすること」と判断できるため、原則禁止とします。"
  }
 ]
