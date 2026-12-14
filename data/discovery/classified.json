@@ -1846,5 +1846,13 @@
   "url": "https://www.town.ichinomiya.chiba.jp/kosodate/education/gakkolink/torami-e/2.html",
   "result": "unknown",
   "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-14",
+  "muni": "小金井市",
+  "pref": "東京都",
+  "url": "http://www.city.koganei.lg.jp/kurashi/472/bosai/bosaiservice/saigaikyouteitou.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
  }
 ]
