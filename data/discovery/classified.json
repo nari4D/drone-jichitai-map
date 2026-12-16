@@ -1854,5 +1854,13 @@
   "url": "http://www.city.koganei.lg.jp/kurashi/472/bosai/bosaiservice/saigaikyouteitou.html",
   "result": "unknown",
   "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-16",
+  "muni": "小田原市",
+  "pref": "神奈川県",
+  "url": "https://www.city.odawara.kanagawa.jp/kanko/spot/p31082.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
  }
 ]
