@@ -1870,5 +1870,29 @@
   "url": "https://www.city.kamogawa.lg.jp/index.html",
   "result": "unknown",
   "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-19",
+  "muni": "秩父市",
+  "pref": "埼玉県",
+  "url": "https://www.city.chichibu.lg.jp/dd.aspx?menuid=1350",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-19",
+  "muni": "日高市",
+  "pref": "埼玉県",
+  "url": "https://www.city.hidaka.lg.jp/index.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-19",
+  "muni": "日高市",
+  "pref": "埼玉県",
+  "url": "https://www.city.hidaka.lg.jp/childcare_education/event/35711.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
  }
 ]
