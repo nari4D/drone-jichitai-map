@@ -163,9 +163,14 @@
     {
      "label": "台東区 公園、児童遊園利用上のルール（リモコン飛行機・ドローン等の飛行を禁止）",
      "url": "https://www.city.taito.lg.jp/kenchiku/hanamidori/koen/riyo.html"
+    },
+    {
+     "label": "台東区 公式（自動分類 2026-12-21 確認）",
+     "url": "https://www.city.taito.lg.jp/kenchiku/hanamidori/koen/shokai/bousaihiroba.html",
+     "quote": "ドローンやラジコンの使用"
     }
    ],
-   "確認日": "2026-07-13"
+   "確認日": "2026-12-21"
   },
   "千代田区": {
    "category": "prohibited",

@@ -1894,5 +1894,13 @@
   "url": "https://www.city.hidaka.lg.jp/childcare_education/event/35711.html",
   "result": "unknown",
   "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-21",
+  "muni": "台東区",
+  "pref": "東京都",
+  "url": "https://www.city.taito.lg.jp/kenchiku/hanamidori/koen/shokai/bousaihiroba.html",
+  "result": "prohibited",
+  "quote": "ドローンやラジコンの使用"
  }
 ]
