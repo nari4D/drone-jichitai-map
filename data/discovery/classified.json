@@ -1910,5 +1910,21 @@
   "url": "https://www.city.shibuya.tokyo.jp/kodomo/gakko-kyoiku/new-gakko/atarashii_gakko_dukuri.html",
   "result": "unknown",
   "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-24",
+  "muni": "成田市",
+  "pref": "千葉県",
+  "url": "https://www.city.narita.chiba.jp/environment/index0064.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2026-12-24",
+  "muni": "成田市",
+  "pref": "千葉県",
+  "url": "https://www.city.narita.chiba.jp/shisei/page0146_00032.html",
+  "result": "restricted",
+  "quote": "公園内でのドローンやラジコンヘリ等の飛行は、成田市都市公園条例の「\n行為の禁止\n」に該当するため、飛行させる場合は市の許可が必要になります。"
  }
 ]
