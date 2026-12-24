@@ -1926,5 +1926,13 @@
   "url": "https://www.city.narita.chiba.jp/shisei/page0146_00032.html",
   "result": "restricted",
   "quote": "公園内でのドローンやラジコンヘリ等の飛行は、成田市都市公園条例の「\n行為の禁止\n」に該当するため、飛行させる場合は市の許可が必要になります。"
+ },
+ {
+  "date": "2026-12-25",
+  "muni": "鴨川市",
+  "pref": "千葉県",
+  "url": "https://www.city.kamogawa.lg.jp/index.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
  }
 ]
