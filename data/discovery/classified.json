@@ -1990,5 +1990,13 @@
   "url": "http://www.city.koganei.lg.jp/kankobunka/bunkazai/oshirase/kyodoshi.html",
   "result": "unknown",
   "reason": "LLMがunknownと判定"
+ },
+ {
+  "date": "2027-01-01",
+  "muni": "船橋市",
+  "pref": "千葉県",
+  "url": "https://www.city.funabashi.lg.jp/machi/kouen/002/p153397.html",
+  "result": "unknown",
+  "reason": "LLMがunknownと判定"
  }
 ]
